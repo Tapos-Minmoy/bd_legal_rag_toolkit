@@ -1,0 +1,17 @@
+# Basic configuration for BD Legal RAG Toolkit
+storage:
+  raw_dir: data/raw
+  parsed_dir: data/parsed
+  db_path: data/bronze/legal.db
+  index_dir: data/index
+
+crawlers:
+  user_agent: "BD-Legal-RAG/1.0 (+research; contact: admin@example.com)"
+  delay_seconds: 1.2
+  retries: 3
+  timeout: 30
+
+embedding:
+  model_name: "BAAI/bge-m3"
+  batch_size: 64
+  normalize: true
